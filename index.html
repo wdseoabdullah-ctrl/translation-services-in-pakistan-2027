@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Translation.pk — Certified Document Translation & Interpretation Resource Hub</title>
+  <meta name="description" content="Complete directory of certified translation services, 45+ languages, embassy & visa document translation, study abroad guides, and interpretation services across Pakistan and worldwide by Translation.pk." />
+  <meta property="og:title" content="Translation.pk — Certified Translation & Interpretation Hub" />
+  <meta property="og:description" content="Explore certified document translation, legal, medical, academic, visa, and interpretation services in 45+ languages." />
+  <meta property="og:image" content="https://www.translation.pk/assets/images/translation-pk-social-share.jpg" />
+  <meta property="og:url" content="https://www.translation.pk/" />
+  <meta property="og:type" content="website" />
+
+  <link rel="icon" href="https://www.translation.pk/favicon.ico?v=1.1.8" sizes="any" />
+  <link rel="icon" href="https://www.translation.pk/assets/images/translation-pk-favicon.svg?v=1.1.8" type="image/svg+xml" />
+  <link rel="icon" href="https://www.translation.pk/assets/images/translation-pk-favicon-32.png?v=1.1.8" type="image/png" sizes="32x32" />
+  <link rel="apple-touch-icon" href="https://www.translation.pk/assets/images/translation-pk-apple-touch-icon.png?v=1.1.8" />
+
+  <style>
+    :root {
+      --bg: #f6f8f7;
+      --surface: #ffffff;
+      --primary: #0f4c3a;
+      --primary-light: #1a6b52;
+      --accent: #d97706;
+      --text: #1c2421;
+      --muted: #52615c;
+      --border: #dfe6e3;
+      --radius: 12px;
+      --shadow: 0 4px 18px rgba(15, 76, 58, 0.06);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    /* Header / Nav */
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .nav-wrap {
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 0.9rem 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      text-decoration: none;
+      color: var(--primary);
+      font-weight: 800;
+      font-size: 1.25rem;
+      letter-spacing: -0.02em;
+    }
+    .brand img { width: 30px; height: 30px; border-radius: 6px; }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      font-size: 0.92rem;
+    }
+    nav a {
+      text-decoration: none;
+      color: var(--muted);
+      font-weight: 500;
+      transition: color 0.15s;
+    }
+    nav a:hover { color: var(--primary); }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, #0b3b2d 0%, #145e48 60%, #1d7a5e 100%);
+      color: #ffffff;
+      padding: 3.5rem 1.25rem;
+    }
+    .hero-inner {
+      max-width: 1220px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 2.5rem;
+      align-items: center;
+    }
+    .hero h1 {
+      font-size: clamp(1.9rem, 3.6vw, 2.85rem);
+      line-height: 1.15;
+      margin-bottom: 1rem;
+      font-weight: 800;
+    }
+    .hero p {
+      font-size: 1.05rem;
+      color: #e2f1ec;
+      margin-bottom: 1.5rem;
+      max-width: 600px;
+    }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+    .btn {
+      display: inline-block;
+      padding: 0.7rem 1.3rem;
+      border-radius: 8px;
+      font-weight: 600;
+      text-decoration: none;
+      font-size: 0.95rem;
+      transition: transform 0.15s, opacity 0.15s;
+    }
+    .btn:hover { transform: translateY(-1px); opacity: 0.94; }
+    .btn-primary { background: var(--accent); color: #ffffff; }
+    .btn-outline { border: 1.5px solid rgba(255,255,255,0.6); color: #ffffff; }
+    .btn-whatsapp { background: #25d366; color: #092b16; }
+    .hero-media {
+      background: rgba(255,255,255,0.08);
+      padding: 0.6rem;
+      border-radius: var(--radius);
+      border: 1px solid rgba(255,255,255,0.2);
+    }
+    .hero-media img {
+      width: 100%;
+      display: block;
+      border-radius: 8px;
+      object-fit: cover;
+    }
+
+    /* Main Container */
+    main {
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 2.5rem 1.25rem 4rem;
+    }
+    section { margin-bottom: 3.5rem; }
+    .section-head {
+      margin-bottom: 1.25rem;
+      border-left: 4px solid var(--primary);
+      padding-left: 0.85rem;
+    }
+    .section-head h2 {
+      font-size: 1.55rem;
+      color: var(--primary);
+      line-height: 1.25;
+    }
+    .section-head p {
+      font-size: 0.95rem;
+      color: var(--muted);
+    }
+
+    /* Cards & Grids */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 1rem;
+    }
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+      gap: 1rem;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.15rem;
+      box-shadow: var(--shadow);
+    }
+    .card h3 {
+      font-size: 1.05rem;
+      color: var(--primary);
+      margin-bottom: 0.65rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.4rem;
+    }
+
+    /* Link Lists & Pills */
+    .link-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+    }
+    .link-list a {
+      color: var(--text);
+      text-decoration: none;
+      font-size: 0.92rem;
+      padding: 0.15rem 0;
+      display: inline-block;
+      transition: color 0.15s;
+    }
+    .link-list a:hover {
+      color: var(--primary-light);
+      text-decoration: underline;
+    }
+    .pill-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    .pill {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      text-decoration: none;
+      font-size: 0.88rem;
+      padding: 0.38rem 0.78rem;
+      border-radius: 999px;
+      transition: all 0.15s;
+    }
+    .pill:hover {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #ffffff;
+    }
+
+    /* Country Image Gallery */
+    .country-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+      gap: 1rem;
+    }
+    .country-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      text-decoration: none;
+      color: var(--text);
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.18s;
+    }
+    .country-card:hover { transform: translateY(-3px); }
+    .country-card img {
+      width: 100%;
+      height: 130px;
+      object-fit: cover;
+      display: block;
+    }
+    .country-card span {
+      padding: 0.65rem 0.8rem;
+      font-weight: 600;
+      font-size: 0.92rem;
+      color: var(--primary);
+    }
+
+    /* Footer */
+    footer {
+      background: #0d261f;
+      color: #cfe0da;
+      padding: 2.5rem 1.25rem;
+      font-size: 0.9rem;
+    }
+    .footer-inner {
+      max-width: 1220px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.75rem;
+    }
+    footer h4 { color: #ffffff; margin-bottom: 0.7rem; font-size: 1rem; }
+    footer a { color: #cfe0da; text-decoration: none; }
+    footer a:hover { color: #ffffff; text-decoration: underline; }
+    .footer-bottom {
+      max-width: 1220px;
+      margin: 2rem auto 0;
+      padding-top: 1.25rem;
+      border-top: 1px solid rgba(255,255,255,0.12);
+      text-align: center;
+      font-size: 0.85rem;
+      color: #9cb5ac;
+    }
+
+    @media (max-width: 820px) {
+      .hero-inner { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="nav-wrap">
+      <a class="brand" href="https://www.translation.pk/" rel="dofollow">
+        <img src="https://www.translation.pk/assets/images/translation-pk-favicon-32.png?v=1.1.8" alt="Translation.pk logo" />
+        <span>Translation.pk</span>
+      </a>
+      <nav>
+        <a href="#services">Services</a>
+        <a href="#documents">Documents</a>
+        <a href="#languages">Languages</a>
+        <a href="#countries">Countries</a>
+        <a href="#study-abroad">Study Abroad</a>
+        <a href="#interpreters">Interpreters</a>
+        <a href="#cities">Cities</a>
+        <a href="#guides">Guides</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="hero">
+    <div class="hero-inner">
+      <div>
+        <h1>Certified Document Translation &amp; Language Services Hub</h1>
+        <p>
+          Explore the complete resource directory for <a href="https://www.translation.pk/" rel="dofollow" style="color:#ffd180;font-weight:600;">Translation.pk</a> — offering embassy-accepted certified translations, legal &amp; medical document localization, visa file preparation, study abroad packages, and professional interpreters in 45+ languages.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://www.translation.pk/ask-quote.html" rel="dofollow">Request Free Quote</a>
+          <a class="btn btn-whatsapp" href="https://wa.me/923135040795?text=Hello%20Translation.pk%2C%20I%20need%20a%20quotation%20for%20translation%20services." rel="dofollow">WhatsApp Quote</a>
+          <a class="btn btn-outline" href="tel:+923135040795">+92 313 5040795</a>
+          <a class="btn btn-outline" href="tel:+92512303397">+92 51 2303397</a>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://www.translation.pk/assets/images/translation-pk-social-share.jpg" alt="Translation.pk certified translation services across Pakistan" />
+      </div>
+    </div>
+  </div>
+
+  <main>
+
+    <!-- Core Services -->
+    <section id="services">
+      <div class="section-head">
+        <h2>Core Translation &amp; Localization Services</h2>
+        <p>Official, certified, and industry-specific translation workflows backed by strict quality assurance.</p>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <h3>Primary Services</h3>
+          <ul class="link-list">
+            <li><a href="https://www.translation.pk/services/" rel="dofollow">All Translation Services</a></li>
+            <li><a href="https://www.translation.pk/certified-translation-services/" rel="dofollow">Certified Translation Services</a></li>
+            <li><a href="https://www.translation.pk/document-translation-services/" rel="dofollow">Document Translation Services</a></li>
+            <li><a href="https://www.translation.pk/document-translation/" rel="dofollow">Document Translation Hub</a></li>
+            <li><a href="https://www.translation.pk/translation-process/" rel="dofollow">Translation Process</a></li>
+            <li><a href="https://www.translation.pk/quality-assurance/" rel="dofollow">Quality Assurance</a></li>
+            <li><a href="https://www.translationservices.pk/" rel="dofollow">TranslationServices.pk Partner</a></li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Industry Specializations</h3>
+          <ul class="link-list">
+            <li><a href="https://www.translation.pk/legal-translation-services/" rel="dofollow">Legal Translation Services</a></li>
+            <li><a href="https://www.translation.pk/medical-translation-services/" rel="dofollow">Medical Translation Services</a></li>
+            <li><a href="https://www.translation.pk/academic-translation-services/" rel="dofollow">Academic Translation Services</a></li>
+            <li><a href="https://www.translation.pk/business-translation-services/" rel="dofollow">Business Translation Services</a></li>
+            <li><a href="https://www.translation.pk/website-translation-services/" rel="dofollow">Website Translation Services</a></li>
+            <li><a href="https://www.translation.pk/software-localization-translation-services/" rel="dofollow">Software Localization Services</a></li>
+            <li><a href="https://www.translation.pk/patent-translation-services/" rel="dofollow">Patent Translation Services</a></li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Visa, Embassy &amp; Media</h3>
+          <ul class="link-list">
+            <li><a href="https://www.translation.pk/embassy-documents-language-translation/" rel="dofollow">Embassy Documents Translation</a></li>
+            <li><a href="https://www.translation.pk/visa-document-translation/" rel="dofollow">Visa Document Translation</a></li>
+            <li><a href="https://www.translation.pk/visa-file-preparation-services/" rel="dofollow">Visa File Preparation Services</a></li>
+            <li><a href="https://www.translation.pk/transcription-services/" rel="dofollow">Transcription Services</a></li>
+            <li><a href="https://www.translation.pk/proofreading-services/" rel="dofollow">Proofreading Services</a></li>
+            <li><a href="https://www.translation.pk/editing-services/" rel="dofollow">Editing Services</a></li>
+            <li><a href="https://www.translation.pk/subtitling-services/" rel="dofollow">Subtitling Services</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visa Categories -->
+    <section id="visa">
+      <div class="section-head">
+        <h2>Visa &amp; Immigration Document Translation</h2>
+        <p>Embassy-compliant certified translations for every visa category.</p>
+      </div>
+      <div class="pill-grid">
+        <a class="pill" href="https://www.translation.pk/immigration-translation-services/" rel="dofollow">Immigration Translation</a>
+        <a class="pill" href="https://www.translation.pk/immigration-visa-document-translation/" rel="dofollow">Immigration Visa Documents</a>
+        <a class="pill" href="https://www.translation.pk/spouse-visa-document-translation/" rel="dofollow">Spouse Visa Documents</a>
+        <a class="pill" href="https://www.translation.pk/visit-visa-document-translation/" rel="dofollow">Visit Visa Documents</a>
+        <a class="pill" href="https://www.translation.pk/work-visa-document-translation/" rel="dofollow">Work Visa Documents</a>
+        <a class="pill" href="https://www.translation.pk/residence-visa-document-translation/" rel="dofollow">Residence Visa Documents</a>
+        <a class="pill" href="https://www.translation.pk/citizenship-document-translation/" rel="dofollow">Citizenship Documents</a>
+      </div>
+    </section>
+
+    <!-- Document Types -->
+    <section id="documents">
+      <div class="section-head">
+        <h2>Document Types We Translate</h2>
+        <p>Direct links to certified translation pages for civil, legal, academic, medical, and financial documents.</p>
+      </div>
+      <div class="grid-4">
+        <div class="card">
+          <h3>Civil &amp; Identity</h3>
+          <ul class="link-list">
+            <li><a href="https://www.translation.pk/nikahnama-translation-services/" rel="dofollow">Nikahnama Translation</a></li>
+            <li><a href="https://www.translation.pk/marriage-certificate-translation-services/" rel="dofollow">Marriage Certificate</a></li>
+            <li><a href="https://www.translation.pk/birth-certificate-translation-services/" rel="dofollow">Birth Certificate</a></li>
+            <li><a href="https://www.translation.pk/death-certificate-translation-services/" rel="dofollow">Death Certificate</a></li>
+            <li><a href="https://www.translation.pk/divorce-certificate-translation-services/" rel="dofollow">Divorce Certificate</a></li>
+            <li><a href="https://www.translation.pk/passport-translation-services/" rel="dofollow">Passport Translation</a></li>
+            <li><a href="https://www.translation.pk/nic-translation-services/" rel="dofollow">NIC / CNIC Translation</a></li>
+            <li><a href="https://www.translation.pk/character-certificate-translation-services/" rel="dofollow">Character Certificate</a></li>
+            <li><a href="https://www.translation.pk/police-verification-translation-services/" rel="dofollow">Police Verification</a></li>
+            <li><a href="https://www.translation.pk/police-certificate-translation-services/" rel="dofollow">Police Certificate</a></li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Legal &amp; Court</h3>
+          <ul class="link-list">
+            <li><a href="https://www.translation.pk/agreement-translation-services/" rel="dofollow">Agreement Translation</a></li>
+            <li><a href="https://www.translation.pk/contracts-translation-services/" rel="dofollow">Contracts Translation</a></li>
+            <li><a href="https://www.translation.pk/contract-translation-services/" rel="dofollow">Contract Translation</a></li>
+            <li><a href="https://www.translation.pk/court-documents-translation-services/" rel="dofollow">Court Documents</a></li>
+            <li><a href="https://www.translation.pk/court-document-translation-services/" rel="dofollow">Court Document</a></li>
+            <li><a href="https://www.translation.pk/fir-translation-services/" rel="dofollow">FIR Translation</a></li>
+            <li><a href="https://www.translation.pk/legal-correspondence-translation-services/" rel="dofollow">Legal Correspondence</a></li>
+            <li><a href="https://www.translation.pk/legal-document-translation-services/" rel="dofollow">Legal Document</a></li>
+            <li><a href="https://www.translation.pk/litigation-translation-services/" rel="dofollow">Litigation Translation</a></li>
+            <li><a href="https://www.translation.pk/affidavit/" rel="dofollow">Affidavit Translation</a></li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Academic &amp; Medical</h3>
+          <ul class="link-list">
+            <li><a href="https://www.translation.pk/degree-translation-services/" rel="dofollow">Degree Translation</a></li>
+            <li><a href="https://www.translation.pk/transcript-translation-services/" rel="dofollow">Transcript Translation</a></li>
+            <li><a href="https://www.translation.pk/certificate-translation-services/" rel="dofollow">Certificate Translation</a></li>
+            <li><a href="https://www.translation.pk/thesis-translation-services/" rel="dofollow">Thesis Translation</a></li>
+            <li><a href="https://www.translation.pk/article-translation-services/" rel="dofollow">Article Translation</a></li>
+            <li><a href="https://www.translation.pk/book-translation-services/" rel="dofollow">Book Translation</a></li>
+            <li><a href="https://www.translation.pk/cv-translation-services/" rel="dofollow">CV / Resume Translation</a></li>
+            <li><a href="https://www.translation.pk/experience-letter-translation-services/" rel="dofollow">Experience Letter</a></li>
+            <li><a href="https://www.translation.pk/medical-certificate-translation-services/" rel="dofollow">Medical Certificate</a></li>
+            <li><a href="https://www.translation.pk/medical-document-translation-services/" rel="dofollow">Medical Document</a></li>
+            <li><a href="https://www.translation.pk/medical-report-translation-services/" rel="dofollow">Medical Report</a></li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Business &amp; Financial</h3>
+          <ul class="link-list">
+            <li><a href="https://www.translation.pk/bank-statement-translation-services/" rel="dofollow">Bank Statement</a></li>
+            <li><a href="https://www.translation.pk/banking-documents-translation-services/" rel="dofollow">Banking Documents</a></li>
+            <li><a href="https://www.translation.pk/balance-sheet-translation-services/" rel="dofollow">Balance Sheet</a></li>
+            <li><a href="https://www.translation.pk/financial-documents-translation-services/" rel="dofollow">Financial Documents</a></li>
+            <li><a href="https://www.translation.pk/investment-document-translation-services/" rel="dofollow">Investment Documents</a></li>
+            <li><a href="https://www.translation.pk/business-transactions-translation-services/" rel="dofollow">Business Transactions</a></li>
+            <li><a href="https://www.translation.pk/company-document-translation-services/" rel="dofollow">Company Documents</a></li>
+            <li><a href="https://www.translation.pk/annual-report-translation-services/" rel="dofollow">Annual Reports</a></li>
+            <li><a href="https://www.translation.pk/reports-translation-services/" rel="dofollow">General Reports</a></li>
+            <li><a href="https://www.translation.pk/press-release-translation-services/" rel="dofollow">Press Releases</a></li>
+            <li><a href="https://www.translation.pk/brochure-translation-services/" rel="dofollow">Brochures</a></li>
+            <li><a href="https://www.translation.pk/form-translation-services/" rel="dofollow">Forms Translation</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Country Gallery with Provided Images -->
+    <section id="countries">
+      <div class="section-head">
+        <h2>Countries &amp; Embassies Served</h2>
+        <p>Certified translation tailored for embassies, ministries, and universities worldwide. View the full <a href="https://www.translation.pk/countries/" rel="dofollow">Countries Directory</a>.</p>
+      </div>
+      <div class="country-grid">
+        <a class="country-card" href="https://www.translation.pk/countries/" rel="dofollow">
+          <img src="https://www.translation.pk/_images/countries/saudi-arabia-kaaba.webp?v=1.1.8" alt="Saudi Arabia translation services" loading="lazy" />
+          <span>Saudi Arabia</span>
+        </a>
+        <a class="country-card" href="https://www.translation.pk/study-in-uk/" rel="dofollow">
+          <img src="https://www.translation.pk/_images/countries/london-united-kingdom.webp?v=1.1.8" alt="United Kingdom translation services" loading="lazy" />
+          <span>United Kingdom</span>
+        </a>
+        <a class="country-card" href="https://www.translation.pk/study-in-canada/" rel="dofollow">
+          <img src="https://www.translation.pk/_images/countries/canada.webp?v=1.1.8" alt="Canada translation services" loading="lazy" />
+          <span>Canada</span>
+        </a>
+        <a class="country-card" href="https://www.translation.pk/study-in-australia/" rel="dofollow">
+          <img src="https://www.translation.pk/_images/countries/sydney-australia.webp?v=1.1.8" alt="Australia translation services" loading="lazy" />
+          <span>Australia</span>
+        </a>
+        <a class="country-card" href="https://www.translation.pk/study-in-germany/" rel="dofollow">
+          <img src="https://www.translation.pk/_images/countries/germany.webp?v=1.1.8" alt="Germany translation services" loading="lazy" />
+          <span>Germany</span>
+        </a>
+        <a class="country-card" href="https://www.translation.pk/study-in-usa/" rel="dofollow">
+          <img src="https://www.translation.pk/_images/countries/united-states.webp?v=1.1.8" alt="United States translation services" loading="lazy" />
+          <span>United States</span>
+        </a>
+        <a class="country-card" href="https://www.translation.pk/dubai-translation-services.html" rel="dofollow">
+          <img src="https://www.translation.pk/_images/countries/dubai-united-arab-emirates.webp?v=1.1.8" alt="Dubai UAE translation services" loading="lazy" />
+          <span>Dubai / UAE</span>
+        </a>
+        <a class="country-card" href="https://www.translation.pk/study-in-china/" rel="dofollow">
+          <img src="https://www.translation.pk/_images/countries/china.webp?v=1.1.8" alt="China translation services" loading="lazy" />
+          <span>China</span>
+        </a>
+        <a class="country-card" href="https://www.translation.pk/study-in-russia/" rel="dofollow">
+          <img src="https://www.translation.pk/_images/countries/russia.webp?v=1.1.8" alt="Russia translation services" loading="lazy" />
+          <span>Russia</span>
+        </a>
+        <a class="country-card" href="https://www.translation.pk/study-in-italy/" rel="dofollow">
+          <img src="https://www.translation.pk/_images/countries/italy.webp?v=1.1.8" alt="Italy translation services" loading="lazy" />
+          <span>Italy</span>
+        </a>
+        <a class="country-card" href="https://www.translation.pk/study-in-spain/" rel="dofollow">
+          <img src="https://www.translation.pk/_images/countries/spain.webp?v=1.1.8" alt="Spain translation services" loading="lazy" />
+          <span>Spain</span>
+        </a>
+        <a class="country-card" href="https://www.translation.pk/study-in-serbia/" rel="dofollow">
+          <img src="https://www.translation.pk/_images/countries/serbia.webp?v=1.1.8" alt="Serbia translation services" loading="lazy" />
+          <span>Serbia</span>
+        </a>
+        <a class="country-card" href="https://www.translation.pk/study-in-romania/" rel="dofollow">
+          <img src="https://www.translation.pk/_images/countries/romania.webp?v=1.1.8" alt="Romania translation services" loading="lazy" />
+          <span>Romania</span>
+        </a>
+        <a class="country-card" href="https://www.translation.pk/study-in-new-zealand/" rel="dofollow">
+          <img src="https://www.translation.pk/_images/countries/new-zealand.webp?v=1.1.8" alt="New Zealand translation services" loading="lazy" />
+          <span>New Zealand</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Study Abroad -->
+    <section id="study-abroad">
+      <div class="section-head">
+        <h2>Study Abroad Translation Packages</h2>
+        <p>Academic transcripts, degrees, bank statements, and sponsor letters prepared for international admissions. Visit <a href="https://www.translation.pk/study-abroad/" rel="dofollow">Study Abroad Hub</a>.</p>
+      </div>
+      <div class="pill-grid">
+        <a class="pill" href="https://www.translation.pk/study-in-uk/" rel="dofollow">Study in UK</a>
+        <a class="pill" href="https://www.translation.pk/study-in-canada/" rel="dofollow">Study in Canada</a>
+        <a class="pill" href="https://www.translation.pk/study-in-australia/" rel="dofollow">Study in Australia</a>
+        <a class="pill" href="https://www.translation.pk/study-in-germany/" rel="dofollow">Study in Germany</a>
+        <a class="pill" href="https://www.translation.pk/study-in-usa/" rel="dofollow">Study in USA</a>
+        <a class="pill" href="https://www.translation.pk/study-in-new-zealand/" rel="dofollow">Study in New Zealand</a>
+        <a class="pill" href="https://www.translation.pk/study-in-italy/" rel="dofollow">Study in Italy</a>
+        <a class="pill" href="https://www.translation.pk/study-in-spain/" rel="dofollow">Study in Spain</a>
+        <a class="pill" href="https://www.translation.pk/study-in-france/" rel="dofollow">Study in France</a>
+        <a class="pill" href="https://www.translation.pk/study-in-ireland/" rel="dofollow">Study in Ireland</a>
+        <a class="pill" href="https://www.translation.pk/study-in-sweden/" rel="dofollow">Study in Sweden</a>
+        <a class="pill" href="https://www.translation.pk/study-in-finland/" rel="dofollow">Study in Finland</a>
+        <a class="pill" href="https://www.translation.pk/study-in-china/" rel="dofollow">Study in China</a>
+        <a class="pill" href="https://www.translation.pk/study-in-russia/" rel="dofollow">Study in Russia</a>
+        <a class="pill" href="https://www.translation.pk/study-in-romania/" rel="dofollow">Study in Romania</a>
+        <a class="pill" href="https://www.translation.pk/study-in-serbia/" rel="dofollow">Study in Serbia</a>
+        <a class="pill" href="https://www.translation.pk/study-in-turkey/" rel="dofollow">Study in Turkey</a>
+        <a class="pill" href="https://www.translation.pk/study-in-malaysia/" rel="dofollow">Study in Malaysia</a>
+      </div>
+    </section>
+
+    <!-- Languages -->
+    <section id="languages">
+      <div class="section-head">
+        <h2>45+ Supported Languages</h2>
+        <p>Browse our <a href="https://www.translation.pk/language-translator/" rel="dofollow">Language Translator Hub</a> or the complete <a href="https://www.translation.pk/sitemap/#languages" rel="dofollow">Languages Sitemap</a>.</p>
+      </div>
+      <div class="pill-grid">
+        <a class="pill" href="https://www.translation.pk/arabic-translation.html" rel="dofollow">Arabic</a>
+        <a class="pill" href="https://www.translation.pk/chinese-translation.html" rel="dofollow">Chinese</a>
+        <a class="pill" href="https://www.translation.pk/english-translation.html" rel="dofollow">English</a>
+        <a class="pill" href="https://www.translation.pk/french-translation.html" rel="dofollow">French</a>
+        <a class="pill" href="https://www.translation.pk/german-translation.html" rel="dofollow">German</a>
+        <a class="pill" href="https://www.translation.pk/italian-translation.html" rel="dofollow">Italian</a>
+        <a class="pill" href="https://www.translation.pk/japanese-translation.html" rel="dofollow">Japanese</a>
+        <a class="pill" href="https://www.translation.pk/korean-translation.html" rel="dofollow">Korean</a>
+        <a class="pill" href="https://www.translation.pk/russian-translation.html" rel="dofollow">Russian</a>
+        <a class="pill" href="https://www.translation.pk/spanish-translation.html" rel="dofollow">Spanish</a>
+        <a class="pill" href="https://www.translation.pk/urdu-translation.html" rel="dofollow">Urdu</a>
+        <a class="pill" href="https://www.translation.pk/balochi-translation.html" rel="dofollow">Balochi</a>
+        <a class="pill" href="https://www.translation.pk/dari-translation.html" rel="dofollow">Dari</a>
+        <a class="pill" href="https://www.translation.pk/hindi-translation.html" rel="dofollow">Hindi</a>
+        <a class="pill" href="https://www.translation.pk/pashto-translation.html" rel="dofollow">Pashto</a>
+        <a class="pill" href="https://www.translation.pk/persian-translation.html" rel="dofollow">Persian</a>
+        <a class="pill" href="https://www.translation.pk/punjabi-translation.html" rel="dofollow">Punjabi</a>
+        <a class="pill" href="https://www.translation.pk/sindhi-translation.html" rel="dofollow">Sindhi</a>
+        <a class="pill" href="https://www.translation.pk/filipino-translation.html" rel="dofollow">Filipino</a>
+        <a class="pill" href="https://www.translation.pk/indonesian-translation.html" rel="dofollow">Indonesian</a>
+        <a class="pill" href="https://www.translation.pk/malay-translation.html" rel="dofollow">Malay</a>
+        <a class="pill" href="https://www.translation.pk/thai-translation.html" rel="dofollow">Thai</a>
+        <a class="pill" href="https://www.translation.pk/czech-translation.html" rel="dofollow">Czech</a>
+        <a class="pill" href="https://www.translation.pk/dutch-translation.html" rel="dofollow">Dutch</a>
+        <a class="pill" href="https://www.translation.pk/greek-translation.html" rel="dofollow">Greek</a>
+        <a class="pill" href="https://www.translation.pk/polish-translation.html" rel="dofollow">Polish</a>
+        <a class="pill" href="https://www.translation.pk/portuguese-translation.html" rel="dofollow">Portuguese</a>
+        <a class="pill" href="https://www.translation.pk/romanian-translation.html" rel="dofollow">Romanian</a>
+        <a class="pill" href="https://www.translation.pk/swedish-translation.html" rel="dofollow">Swedish</a>
+        <a class="pill" href="https://www.translation.pk/danish-translation.html" rel="dofollow">Danish</a>
+        <a class="pill" href="https://www.translation.pk/finnish-translation.html" rel="dofollow">Finnish</a>
+        <a class="pill" href="https://www.translation.pk/norwegian-translation.html" rel="dofollow">Norwegian</a>
+        <a class="pill" href="https://www.translation.pk/turkish-translation.html" rel="dofollow">Turkish</a>
+        <a class="pill" href="https://www.translation.pk/afrikaans-translation.html" rel="dofollow">Afrikaans</a>
+        <a class="pill" href="https://www.translation.pk/albanian-translation.html" rel="dofollow">Albanian</a>
+        <a class="pill" href="https://www.translation.pk/armenian-translation.html" rel="dofollow">Armenian</a>
+        <a class="pill" href="https://www.translation.pk/azerbaijani-translation.html" rel="dofollow">Azerbaijani</a>
+        <a class="pill" href="https://www.translation.pk/bulgarian-translation.html" rel="dofollow">Bulgarian</a>
+        <a class="pill" href="https://www.translation.pk/croatian-translation.html" rel="dofollow">Croatian</a>
+        <a class="pill" href="https://www.translation.pk/hebrew-translation.html" rel="dofollow">Hebrew</a>
+        <a class="pill" href="https://www.translation.pk/hungarian-translation.html" rel="dofollow">Hungarian</a>
+        <a class="pill" href="https://www.translation.pk/swahili-translation.html" rel="dofollow">Swahili</a>
+        <a class="pill" href="https://www.translation.pk/ukrainian-translation.html" rel="dofollow">Ukrainian</a>
+        <a class="pill" href="https://www.translation.pk/vietnamese-translation.html" rel="dofollow">Vietnamese</a>
+      </div>
+    </section>
+
+    <!-- Interpreters -->
+    <section id="interpreters">
+      <div class="section-head">
+        <h2>Interpretation &amp; Interpreter Booking</h2>
+        <p>Live on-site and remote interpreters for conferences, courts, embassies, and business delegations.</p>
+      </div>
+      <div class="pill-grid">
+        <a class="pill" href="https://www.translation.pk/interpretation-services/" rel="dofollow">Interpretation Services</a>
+        <a class="pill" href="https://www.translation.pk/interpreting-services/" rel="dofollow">Interpreting Services</a>
+        <a class="pill" href="https://www.translation.pk/interpreters/" rel="dofollow">Interpreters Directory</a>
+        <a class="pill" href="https://www.translation.pk/interpreter-booking/" rel="dofollow">Book an Interpreter</a>
+        <a class="pill" href="https://www.translation.pk/arabic-interpreter/" rel="dofollow">Arabic Interpreter</a>
+        <a class="pill" href="https://www.translation.pk/chinese-interpreter/" rel="dofollow">Chinese Interpreter</a>
+        <a class="pill" href="https://www.translation.pk/french-interpreter/" rel="dofollow">French Interpreter</a>
+        <a class="pill" href="https://www.translation.pk/german-interpreter/" rel="dofollow">German Interpreter</a>
+        <a class="pill" href="https://www.translation.pk/urdu-interpreter/" rel="dofollow">Urdu Interpreter</a>
+        <a class="pill" href="https://www.translation.pk/english-interpreter/" rel="dofollow">English Interpreter</a>
+        <a class="pill" href="https://www.translation.pk/russian-interpreter/" rel="dofollow">Russian Interpreter</a>
+        <a class="pill" href="https://www.translation.pk/spanish-interpreter/" rel="dofollow">Spanish Interpreter</a>
+        <a class="pill" href="https://www.translation.pk/italian-interpreter/" rel="dofollow">Italian Interpreter</a>
+        <a class="pill" href="https://www.translation.pk/pashto-interpreter/" rel="dofollow">Pashto Interpreter</a>
+        <a class="pill" href="https://www.translation.pk/persian-interpreter/" rel="dofollow">Persian Interpreter</a>
+      </div>
+    </section>
+
+    <!-- Cities -->
+    <section id="cities">
+      <div class="section-head">
+        <h2>Cities Served — Pakistan &amp; Worldwide</h2>
+        <p>Local pickup/delivery and online certified translation across major cities. View <a href="https://www.translation.pk/cities/" rel="dofollow">All Cities</a>.</p>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <h3>Pakistan</h3>
+          <div class="pill-grid">
+            <a class="pill" href="https://www.translation.pk/islamabad-translation-services.html" rel="dofollow">Islamabad</a>
+            <a class="pill" href="https://www.translation.pk/rawalpindi-translation-services.html" rel="dofollow">Rawalpindi</a>
+            <a class="pill" href="https://www.translation.pk/lahore-translation-services.html" rel="dofollow">Lahore</a>
+            <a class="pill" href="https://www.translation.pk/karachi-translation-services.html" rel="dofollow">Karachi</a>
+            <a class="pill" href="https://www.translation.pk/faisalabad-translation-services.html" rel="dofollow">Faisalabad</a>
+            <a class="pill" href="https://www.translation.pk/multan-translation-services.html" rel="dofollow">Multan</a>
+            <a class="pill" href="https://www.translation.pk/peshawar-translation-services.html" rel="dofollow">Peshawar</a>
+            <a class="pill" href="https://www.translation.pk/sialkot-translation-services.html" rel="dofollow">Sialkot</a>
+            <a class="pill" href="https://www.translation.pk/gujrat-translation-services.html" rel="dofollow">Gujrat</a>
+            <a class="pill" href="https://www.translation.pk/hyderabad-translation-services.html" rel="dofollow">Hyderabad</a>
+            <a class="pill" href="https://www.translation.pk/bahawalpur-translation-services.html" rel="dofollow">Bahawalpur</a>
+            <a class="pill" href="https://www.translation.pk/quetta-translation-services.html" rel="dofollow">Quetta</a>
+            <a class="pill" href="https://www.translation.pk/abbotabad-translation-services.html" rel="dofollow">Abbottabad</a>
+          </div>
+        </div>
+        <div class="card">
+          <h3>International Hubs</h3>
+          <div class="pill-grid">
+            <a class="pill" href="https://www.translation.pk/london-translation-services.html" rel="dofollow">London</a>
+            <a class="pill" href="https://www.translation.pk/new-york-translation-services.html" rel="dofollow">New York</a>
+            <a class="pill" href="https://www.translation.pk/toronto-translation-services.html" rel="dofollow">Toronto</a>
+            <a class="pill" href="https://www.translation.pk/sydney-translation-services.html" rel="dofollow">Sydney</a>
+            <a class="pill" href="https://www.translation.pk/dubai-translation-services.html" rel="dofollow">Dubai</a>
+            <a class="pill" href="https://www.translation.pk/riyadh-translation-services.html" rel="dofollow">Riyadh</a>
+            <a class="pill" href="https://www.translation.pk/berlin-translation-services.html" rel="dofollow">Berlin</a>
+            <a class="pill" href="https://www.translation.pk/paris-translation-services.html" rel="dofollow">Paris</a>
+            <a class="pill" href="https://www.translation.pk/rome-translation-services.html" rel="dofollow">Rome</a>
+            <a class="pill" href="https://www.translation.pk/madrid-translation-services.html" rel="dofollow">Madrid</a>
+          </div>
+        </div>
+        <div class="card" id="guides">
+          <h3>Guides &amp; Resources</h3>
+          <ul class="link-list">
+            <li><a href="https://www.translation.pk/language/" rel="dofollow">Language Knowledge Base</a></li>
+            <li><a href="https://www.translation.pk/language/311/online-certified-translation-how-it-works-step-by-step-process-rules-checklist/" rel="dofollow">Online Certified Translation: Step-by-Step Guide</a></li>
+            <li><a href="https://www.translation.pk/language/310/what-is-included-in-certified-translation-complete-breakdown-elements-rules-checklist/" rel="dofollow">What Is Included in a Certified Translation</a></li>
+            <li><a href="https://www.translation.pk/language/309/how-long-does-certified-translation-take-realistic-turnaround-times-rules-planning-guide/" rel="dofollow">How Long Does Certified Translation Take?</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <h4>Translation.pk</h4>
+        <p>Certified document translation, localization, and interpretation services across Pakistan and worldwide.</p>
+        <p style="margin-top:0.65rem;">
+          Phone: <a href="tel:+923135040795">+92 313 5040795</a><br />
+          Landline: <a href="tel:+92512303397">+92 51 2303397</a><br />
+          <a href="https://wa.me/923135040795?text=Hello%20Translation.pk%2C%20I%20need%20a%20quotation%20for%20translation%20services." rel="dofollow">Chat on WhatsApp</a>
+        </p>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul class="link-list">
+          <li><a href="https://www.translation.pk/about-us/" rel="dofollow">About Us</a></li>
+          <li><a href="https://www.translation.pk/organization-profile.html" rel="dofollow">Organization Profile</a></li>
+          <li><a href="https://www.translation.pk/office-address.html" rel="dofollow">Office Address</a></li>
+          <li><a href="https://www.translation.pk/contactus.html" rel="dofollow">Contact Us</a></li>
+          <li><a href="https://www.translation.pk/ask-quote.html" rel="dofollow">Ask for a Quote</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Partners &amp; Careers</h4>
+        <ul class="link-list">
+          <li><a href="https://www.translation.pk/translator-jobs/" rel="dofollow">Translator Jobs</a></li>
+          <li><a href="https://www.translation.pk/earn-money-commission/" rel="dofollow">Earn Commission</a></li>
+          <li><a href="https://www.translation.pk/payment-options/" rel="dofollow">Payment Options</a></li>
+          <li><a href="https://www.translation.pk/sitemap/" rel="dofollow">Full Sitemap</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <ul class="link-list">
+          <li><a href="https://www.translation.pk/privacy-policy/" rel="dofollow">Privacy Policy</a></li>
+          <li><a href="https://www.translation.pk/terms-and-conditions/" rel="dofollow">Terms &amp; Conditions</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; 2026 <a href="https://www.translation.pk/" rel="dofollow">Translation.pk</a> — Open Resource Hub for Certified Translation &amp; Language Services.
+    </div>
+  </footer>
+
+</body>
+</html>
